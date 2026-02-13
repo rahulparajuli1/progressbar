@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Animated Progress Bar</title>
+
+<style>
+
+
+.container{
+    width:500px;
+    background:#2e2d2d;
+    padding:40px;
+    border-radius:10px;
+    text-align:center;
+}
+
+
+.progress-bar{
+    width:100%;
+    height:25px;
+    background:#eee;
+    border-radius:50px;
+   
+}
+
+.progress{
+    height:100%;
+    width:0;
+    background:#9BAE7F;
+    border-radius:50px;
+    animation:load 3s ease forwards;
+    animation-iteration-count: infinite;
+}
+
+/* Animation */
+@keyframes load{
+    0%{
+        width:0%;
+    }
+    25%{
+        width:12%;   
+    }
+    50%{
+        width: 28%;
+    }
+    75%{
+        width: 68%;
+    }
+    100%{
+        width: 100%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    
+
+    <div class="progress-bar">
+        <div class="progress"></div>
+    </div>
+</div>
+
+</body>
+</html>
